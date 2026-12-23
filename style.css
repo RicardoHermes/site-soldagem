@@ -45,3 +45,5 @@ h2{font-size:clamp(1.9rem,4.5vw,2.8rem)}
 .galeria figure{margin:0}
 .galeria img{width:100%;height:240px;object-fit:cover;border-radius:14px;display:block}
 .galeria figcaption{color:#fff;font-size:.95rem;margin-top:6px}
+
+.secao-escura .galeria figcaption{color:#ffffff !important}
